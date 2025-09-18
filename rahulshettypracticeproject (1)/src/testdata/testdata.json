@@ -1,0 +1,11 @@
+{
+  "validPromo": "rahulshettyacademy",
+  "invalidPromo": "manikantaacademyinvalid",
+  "vegetablesList": [
+    "Brocolli",
+    "Pomegranate",
+    "Mushroom",
+    "Walnuts",
+    "Beetroot"
+  ]
+}
